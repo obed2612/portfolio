@@ -1,0 +1,30 @@
+Portfolio d’Obed MBOMA — structure mise à jour le 23/12/2026
+
+Navigation
+- Barre fixe visible pendant le scroll sur toutes les pages : Retour, Accueil, Parcours, Éducation, Expériences, Projets, Veille, Certifications, Contact et CV.
+- Fil d’Ariane sur chaque page.
+- Tous les liens de direction sont locaux ; les projets et certificats ouvrent des PDF du dossier. Aucun lien vers un dépôt Git.
+- Le CV lié partout est CV_Obed_MBOMA.pdf, copie exacte du fichier fourni.
+
+Pages principales
+- index.html : accueil et accès directs.
+- projet_professionnel.html : projet professionnel en lecture continue.
+- parcours_competences.html : hub relié aux pages du parcours.
+- education.html : formation, avec ancres Bachelor, BTS et Licence.
+- bts-sio-slam.html : présentation de la spécialité SLAM.
+- stage.html : expériences en lecture continue.
+- outils_langages.html : compétences en sections ancrées.
+- methode.html : méthode de travail en phases ancrées.
+- veille_technologie.html : veille en une seule page de lecture continue.
+- certification.html : certifications et certificats PDF locaux.
+- projets.html : hub Licence / BTS SIO SLAM / Bachelor / Auto-école.
+- projets-licence.html, projets-bts.html, projets-bachelor.html : projets en sections ancrées.
+- projet-auto-ecole.html : client lourd Java et client léger PHP reliés, base commune auto_ecole_251, deux PDF locaux.
+- contact.html : coordonnées, CV et formulaire email.
+
+Documents
+- projets/ contient les PDF de projets fournis et reliés depuis leurs sections.
+- certificats/ contient les certificats PDF locaux.
+
+Publication
+- Publier le contenu de l’archive finale, pas les anciennes versions.
