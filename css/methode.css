@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: black;
+    color: white;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* SECTION MÉTHODE */
+.methode {
+    padding: 60px 10%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.methode h1 {
+    font-size: 2.5rem;
+    color: rgb(211,3,3);
+    text-shadow: 0 0 10px rgb(211,3,3);
+    margin-bottom: 20px;
+    text-align: center;
+    animation: fadeSlide 1s ease-in-out;
+}
+
+.methode h2 {
+    font-size: 2rem;
+    color: rgb(211,3,3);
+    margin-top: 40px;
+    margin-bottom: 15px;
+    text-shadow: 0 0 8px rgb(211,3,3);
+    animation: fadeSlide 1s ease-in-out;
+}
+
+.methode p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    animation: fadeSlide 1s ease-in-out;
+}
+
+/* DIAGRAMME DE FLUX */
+.flowchart {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.flow-step {
+    background-color: rgba(211,3,3,0.1);
+    border: 2px solid rgb(211,3,3);
+    border-radius: 12px;
+    padding: 20px;
+    width: 250px;
+    text-align: center;
+    position: relative;
+    transition: 0.3s;
+}
+
+.flow-step:hover {
+    background-color: rgb(211,3,3);
+    color: black;
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgb(211,3,3);
+}
+
+.flow-step h3 {
+    color: rgb(211,3,3);
+    margin-bottom: 10px;
+}
+
+.flow-step p {
+    font-size: 0.95rem;
+}
+
+/* Flèche */
+.flow-step::after {
+    content: '→';
+    position: absolute;
+    top: 50%;
+    right: -25px;
+    font-size: 1.5rem;
+    transform: translateY(-50%);
+    color: rgb(211,3,3);
+}
+
+.flow-step:last-child::after {
+    content: '';
+}
+
+/* BOUTON RETOUR */
+.btn.retour {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.btn.retour button {
+    padding: 12px 30px;
+    background-color: rgb(211,3,3);
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+.btn.retour button:hover {
+    scale: 1.1;
+    background-color: transparent;
+    color: rgb(211,3,3);
+    border: 2px solid rgb(211,3,3);
+    box-shadow: 0 0 20px rgb(211,3,3);
+}
+
+/* ANIMATIONS FADE / SLIDE */
+@keyframes fadeSlide {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .flowchart {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .methode h1 {
+        font-size: 2rem;
+    }
+
+    .methode h2 {
+        font-size: 1.5rem;
+    }
+
+    .methode p, .flow-step p {
+        font-size: 0.95rem;
+    }
+}
